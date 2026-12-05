@@ -1,0 +1,50 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f1f5f9;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1 {
+  text-align: center;
+  color: #1e293b;
+  padding: 25px;
+}
+
+.student-card {
+  background: white;
+  width: 300px;
+  padding: 20px;
+  margin: 20px auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.student-card h2 {
+  color: #2563eb;
+}
+
+.student-card p {
+  font-size: 16px;
+}
+
+button {
+  padding: 9px 14px;
+  margin: 5px;
+  border: none;
+  border-radius: 6px;
+  background-color: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1d4ed8;
+}
